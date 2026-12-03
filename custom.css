@@ -1,0 +1,55 @@
+/* Personal adjustments to Jon Barron's original stylesheet. */
+body { font-size: 16px; line-height: 1.6; }
+.page { max-width: 850px; padding: 40px 24px 24px; box-sizing: border-box; }
+.bio-text { width: 70%; padding: 16px; box-sizing: border-box; }
+.bio-photo { width: 30%; padding: 16px; box-sizing: border-box; }
+.bio-photo img { width: 100%; height: auto; border-radius: 50%; }
+.name { padding-top: 0; text-align: left; font-size: 34px; line-height: 1.35; }
+.chinese-name { display: inline-block; margin-left: 12px; font-size: 27px; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+.position { margin-top: 12px; }
+.bio-links { text-align: left; font-size: 14px; overflow-wrap: anywhere; }
+.separator { padding: 0 5px; }
+.section-header { padding: 20px 16px 8px; }
+.section-header p { margin: 8px 0; }
+.publication-note { font-size: 14px; }
+.selected-label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.honors-list { padding-left: 20px; margin: 16px 0 0; font-size: 14px; }
+.honors-list li { margin: 10px 0; }
+.papers { gap: 8px; margin-top: 0; }
+.paper { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: center; }
+.paper-media { padding: 12px 16px; }
+.paper-media a {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24), 0 0 3px rgba(0, 0, 0, 0.12);
+}
+.paper-media img { display: block; width: 100%; height: auto; max-height: 170px; object-fit: contain; border-radius: 12px; }
+.paper-info { padding: 12px 16px; }
+.paper-info h3 { font-size: 16px; line-height: 1.45; margin: 0 0 5px; font-weight: 700; }
+.paper-authors { text-wrap: initial; }
+.paper-authors, .paper-venue { font-size: 14px; line-height: 1.6; }
+footer { margin: 36px 16px 8px; font-size: 13px; text-align: right; color: var(--text-muted); }
+.skip-link { position: absolute; top: -100px; left: 16px; }
+.skip-link:focus { top: 8px; background: white; padding: 8px; z-index: 1; }
+a:focus-visible { outline: 2px solid #1772d0; outline-offset: 3px; }
+.experience-section { padding: 20px 16px 8px; }
+.experience-entry { margin-top: 20px; font-size: 14px; }
+.entry-heading, .entry-details { display: flex; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; }
+.entry-heading h3 { font-size: 16px; margin: 0; line-height: 1.6; }
+.entry-details { margin-top: 3px; }
+.experience-entry p { margin: 3px 0 0; }
+@media (max-width: 640px) {
+  .page { padding: 20px 8px; }
+  .bio-text { width: 100%; }
+  .bio-photo { width: 160px; align-self: flex-start; }
+  .entry-heading, .entry-details { flex-direction: column; gap: 2px; }
+  .name { font-size: 30px; }
+  .chinese-name { font-size: 24px; margin-left: 8px; }
+  .bio-links a { display: block; margin: 5px 0; }
+  .separator { display: none; }
+  .paper { display: block; }
+  .paper-media { max-width: 260px; }
+  footer { text-align: left; }
+}
