@@ -47,6 +47,13 @@ footer { margin: 36px 16px 8px; font-size: 13px; text-align: right; color: var(-
 .skip-link { position: absolute; top: -100px; left: 16px; }
 .skip-link:focus { top: 8px; background: white; padding: 8px; z-index: 1; }
 a:focus-visible { outline: 2px solid #1772d0; outline-offset: 3px; }
+.map-credit { text-align: right; font-size: 13px; color: #58636b; }
+#projects .entry-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; }
+#projects .entry-heading span, .project-org { color: #53616b; }
+#projects .experience-entry { line-height: 1.5; }
+@media (max-width: 640px) {
+  #projects .entry-heading { grid-template-columns: 1fr; }
+}
 .experience-section { padding: 20px 16px 8px; }
 .experience-entry { margin-top: 20px; font-size: 14px; }
 .entry-heading, .entry-details { display: flex; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; }
